@@ -1,2 +1,1 @@
-print("The decimal number is:",int(number,2))
-# print("The decimal number is:",int(number,8))
+print(s[6:3:-1])

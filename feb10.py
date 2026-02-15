@@ -45,11 +45,11 @@
 # and display back on terminal
 # num =int(input("Enter any decimal number:"))
 # b=bin(num)
-# print(b)
+# print("the binary number :",(b))
 # o=oct(num)
-# print(o)
+# print("the octal number :"o)
 # h=hex(num)
-# print(h)
+# print( "the hexadecimal number :"h)
 
 # 2.Accept binary ,octal or hexadecimal from the user and convert it into decimal 
 # and display back on terminal
